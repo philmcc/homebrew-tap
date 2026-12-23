@@ -1,7 +1,6 @@
 class Pgengram < Formula
   desc "Shared working memory for coding agents, in your own PostgreSQL"
   homepage "https://pgengram.com"
-  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
