@@ -5,23 +5,23 @@ class Pgengram < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/philmcc/pgengram/releases/download/v0.1.0/pgengram_0.1.0_darwin_arm64.tar.gz"
-      sha256 "67ce3dd6e285a2ba8623268b2b6525cc6318556f92b7762bdd2a546971a40c3b"
+      url "https://github.com/philmcc/pgengram/releases/download/v0.2.0/pgengram_0.2.0_darwin_arm64.tar.gz"
+      sha256 "f147886cb494e1b3367b99fd6715e0f27836a36a8d61fdad910db031e941b529"
     end
     on_intel do
-      url "https://github.com/philmcc/pgengram/releases/download/v0.1.0/pgengram_0.1.0_darwin_amd64.tar.gz"
-      sha256 "d97a9b8d07339c6c6e98ca6e00b96f9eba8f64811d3fdecf025577f843083899"
+      url "https://github.com/philmcc/pgengram/releases/download/v0.2.0/pgengram_0.2.0_darwin_amd64.tar.gz"
+      sha256 "1ccf4860f4182624fed1a9b3de4d8df65f5dd47f0a4eef327931dd6998550287"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/philmcc/pgengram/releases/download/v0.1.0/pgengram_0.1.0_linux_arm64.tar.gz"
-      sha256 "a64b64362ebd3666f85a3db2c4877884d996507e3c4aa0bf8f14106d4f45a4ff"
+      url "https://github.com/philmcc/pgengram/releases/download/v0.2.0/pgengram_0.2.0_linux_arm64.tar.gz"
+      sha256 "a3b93eb5c7864fda4b9782854fc58f8c4edb33456b67cae138bb9b518b1d8c3a"
     end
     on_intel do
-      url "https://github.com/philmcc/pgengram/releases/download/v0.1.0/pgengram_0.1.0_linux_amd64.tar.gz"
-      sha256 "3e3ff0dd6d311e7f51124051b51cd0c8105155b88d61f20803d822f6b28f3aca"
+      url "https://github.com/philmcc/pgengram/releases/download/v0.2.0/pgengram_0.2.0_linux_amd64.tar.gz"
+      sha256 "2de28bf0832c698769d4063f99d3d8ebdf8721791b3751f7d6d75343684d4f02"
     end
   end
 
